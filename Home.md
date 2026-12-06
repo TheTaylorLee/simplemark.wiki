@@ -15,7 +15,7 @@ Simplemark is a lightweight, self-hosted bookmark manager and homelab dashboard.
 
 - Nested bookmark folders, search, drag-and-drop, and browser-compatible import/export.
 - A customizable dashboard with service widgets, shortcuts, grouped sections, and optional pages.
-- Search-provider, theme, background, icon, and login settings.
+- Required first-run login, encrypted widget credentials, and search, theme, background, and icon settings.
 - Optional Chromium extension for merging or replacing bookmarks.
 
 Widget integrations are configured in the app; the available catalog is organized by category and may grow over time.

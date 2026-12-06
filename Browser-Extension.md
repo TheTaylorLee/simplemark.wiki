@@ -11,13 +11,11 @@ The unpacked extension syncs bookmarks between a Simplemark instance and Chromiu
 
 ## Use
 
-Open the extension, enter the Simplemark site URL (for example, `https://bookmarks.example.com`), and choose an action:
-
 - **Sync import → Merge** adds browser bookmarks to Simplemark without replacing existing entries.
 - **Sync import → Replace** replaces all Simplemark bookmarks and folders with the browser tree.
 - **Back up browser bookmarks** downloads a Netscape HTML file from the browser.
 - **Back up Simplemark bookmarks** downloads a Netscape HTML file from the server.
 
-The extension asks for permission to access the selected site when you sync. If the instance requires login, it opens a tab for sign-in; sign in there, then retry. Keep the Simplemark server up to date if a sync mode is not recognized.
+The extension asks for permission to access the selected site when you sync. It checks that the site remains on the selected origin and stops without sending bookmarks if the tab or a request redirects elsewhere. If the instance requires login, it opens a tab for sign-in; sign in there, then retry. Keep the Simplemark server up to date if a sync mode is not recognized.
 
 The extension does not continuously synchronize changes; run an import when you want to update Simplemark.

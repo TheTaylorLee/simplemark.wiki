@@ -32,11 +32,11 @@ The app listens on port `8090`. Keep the `./data` mount when upgrading or recrea
 
 ## First steps
 
-1. Open **Settings** and review **General**, **Appearance**, **Search**, and **Widgets**.
-2. Add bookmarks and folders with the **+** button or a context menu.
-3. Configure optional authentication in **Settings → General**.
-4. Put the service behind an HTTPS reverse proxy and restrict network access, especially if you configure service credentials.
+1. Visit the app and create a username and password when prompted.
+2. Open **Settings** and review **General**, **Appearance**, **Search**, and **Widgets**.
+3. Add bookmarks and folders with the **+** button or a context menu.
+4. Put the service behind an HTTPS reverse proxy and restrict network access.
 
-Login is disabled by default. When enabled, it requires sign-in to access the app's pages and API, protecting service credentials from unauthenticated visitors using the website. It does not encrypt credentials stored in the database or full backups, so protect the host's `./data` directory and backup files separately. Use HTTPS and restrict network access rather than exposing port `8090` directly to the public internet.
+Sensitive widget fields, including service credentials and URLs, are encrypted in the database using a key derived from the login credentials. Use a strong, unique password and protect the host's `./data` directory and backups. This encryption does not replace HTTPS: place this service behind an HTTPS reverse proxy, and do not expose port `8090` directly to the public internet.
 
 For bookmark and dashboard usage, see [Bookmarks and Folders](Bookmarks-and-Folders) and [Dashboard and Widgets](Dashboard-and-Widgets).
