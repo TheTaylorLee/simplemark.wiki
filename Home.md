@@ -18,4 +18,19 @@ Simplemark is a lightweight, self-hosted bookmark manager and homelab dashboard.
 - Required first-run login, encrypted widget credentials, and search, theme, background, and icon settings.
 - Optional Chromium extension for merging or replacing bookmarks.
 
-Widget integrations are configured in the app; the available catalog is organized by category and may grow over time.
+<br></br>
+This project is AI developed. Not all widgets are functional and some may require fixing. Contributions that repair widgets are welcome. For the same reason it is not recommended to publish this page to the web.
+
+#### Confirmed functional widgets
+- Adguard
+- Calendar (Agenda view)
+- Dockhand
+- FreshRSS
+- Gluetun
+- qBittorrent
+- Radarr
+- Sonarr
+- Seer
+- Syncthing
+- Tracearr
+- Watchtower
