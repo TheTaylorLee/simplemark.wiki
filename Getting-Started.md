@@ -40,3 +40,7 @@ The app listens on port `8090`. Keep the `./data` mount when upgrading or recrea
 Sensitive widget fields, including service credentials and URLs, are encrypted in the database using a key derived from the login credentials. Use a strong, unique password and protect the host's `./data` directory and backups. This encryption does not replace HTTPS: place this service behind an HTTPS reverse proxy, and do not expose port `8090` directly to the public internet.
 
 For bookmark and dashboard usage, see [Bookmarks and Folders](Bookmarks-and-Folders) and [Dashboard and Widgets](Dashboard-and-Widgets).
+
+## Optional Docker management
+
+See [Docker Dashboard](Docker-Dashboard) to enable local container management in v2.0.0. The basic installation above works without access to the Docker socket.

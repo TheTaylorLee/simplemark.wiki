@@ -5,6 +5,7 @@ Simplemark is a lightweight, self-hosted bookmark manager and homelab dashboard.
 ## Guides
 
 - [Getting Started](Getting-Started) — deploy with Docker Compose and access the app.
+- [Docker Dashboard](Docker-Dashboard) — manage local containers, inspect logs, open shells, and redeploy Compose services.
 - [Bookmarks and Folders](Bookmarks-and-Folders) — organize, search, and manage links.
 - [Dashboard and Widgets](Dashboard-and-Widgets) — configure service cards, shortcuts, and pages.
 - [Browser Extension](Browser-Extension) — sync bookmarks with Chrome or Edge.
@@ -34,3 +35,4 @@ This project is AI developed. Not all widgets are functional and some may requir
 - Syncthing
 - Tracearr
 - Watchtower
+- Weather
