@@ -26,6 +26,7 @@ This project is AI developed. Not all widgets are functional and some may requir
 - Adguard
 - Calendar (Agenda view)
 - Dockhand
+- Disk Space
 - FreshRSS
 - Gluetun
 - qBittorrent
